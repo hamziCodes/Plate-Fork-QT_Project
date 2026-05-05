@@ -1,0 +1,11 @@
+<RCC>
+    <qresource prefix="/res">
+        <file>Project design/Artboard 1.png</file>
+        <file>Project design/Artboard 2.png</file>
+        <file>Project design/Artboard 3.png</file>
+        <file>Project design/Artboard 4.png</file>
+        <file>Project design/Artboard 5.png</file>
+        <file>Project design/Artboard 6.png</file>
+        <file>Project design/Artboard 7.png</file>
+    </qresource>
+</RCC>

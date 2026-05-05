@@ -1,0 +1,14 @@
+# Qt Creator metadata
+*.pro.user
+*.pro.user.*
+
+# Build directories
+build/
+build-*/
+debug/
+release/
+
+# Compiled files
+*.o
+*.obj
+*.exe

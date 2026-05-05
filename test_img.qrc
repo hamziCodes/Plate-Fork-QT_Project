@@ -1,0 +1,5 @@
+<RCC>
+    <qresource prefix="/res">
+        <file>bgimg 1080x720.png</file>
+    </qresource>
+</RCC>

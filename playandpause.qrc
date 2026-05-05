@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/res">
+        <file>Pause play/pause.png</file>
+        <file>Pause play/play.png</file>
+    </qresource>
+</RCC>

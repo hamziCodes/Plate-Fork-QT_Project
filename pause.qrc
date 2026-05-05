@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/res">
+        <file>pause.jpg</file>
+        <file>pplay.jpg</file>
+    </qresource>
+</RCC>
